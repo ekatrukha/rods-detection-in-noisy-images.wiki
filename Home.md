@@ -6,7 +6,7 @@ In addition, contains Matlab scripts to link detections to tracks based on modif
 
 Main topics:   
 * **[[How to install and run rods detection (ImageJ macro)]]** 
-* **[[How to compose detection to tracks]]**
+* **[[How to compose detection to tracks (Matlab)]]**
 * **[[How does detection work?]]**
 
 __________________________________________ 
