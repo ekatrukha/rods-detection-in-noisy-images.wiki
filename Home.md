@@ -8,7 +8,3 @@ Main topics:
 * **[[How to install and run rods detection (ImageJ macro)]]** 
 * **[[How to compose detection to tracks (Matlab)]]**
 * **[[How does detection work?]]**
-
-__________________________________________ 
-Developed in [Cell Biology group](http://cellbiology.science.uu.nl/) of Utrecht University.  
-<a href="mailto:katpyxa@gmail.com">E-mail</a> for any questions.
