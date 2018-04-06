@@ -19,7 +19,7 @@ Click 'OK' to start detection. The macro will report its progress in the _Log_ w
 
 ### Detection results
 
-After the end of macro execution, all detected rods are added as line ROIs to [ROI Manager](https://imagej.nih.gov/ij/docs/guide/146-30.html#sub:ROI-Manager...) at each current slide. You can see them by activating '_Show All_' checkbox in ROI manager. You can add them to overlay using _Image->Overlay->From ROI Manager_ command.   
+After the end of macro execution, all detected rods are added as line ROIs to [ROI Manager](https://imagej.nih.gov/ij/docs/guide/146-30.html#sub:ROI-Manager...) at each corresponding frame/slice. You can see them by activating '_Show All_' checkbox in ROI manager. You can add them to overlay using _Image->Overlay->From ROI Manager_ command.   
 
 ![detection example](http://katpyxa.info/software/rods_detection/detection_example.png)
 
