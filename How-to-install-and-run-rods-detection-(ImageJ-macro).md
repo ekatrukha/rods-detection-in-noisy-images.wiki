@@ -13,7 +13,7 @@ These are parameters of rods detection:
 * _Rod width (SD of PSF, px)_ - width of rods. Choose empirically depending on detection. It is expressed as SD of Gaussian fitted to the transverse profile.
 * _Template angle step (degrees)_ - how many intermediate rods orientation will be detected (in the range from 0 till 180 degree). For example, value of 30 degree will produce six rods orientations: 0, 30, 60, 90, 120, 150 degrees. The less this number, the more precise detection will be (and the longer it will take to process a movie).
 * _Intensity threshold (in noise SD, around 3-7)_ - decrease this value to detect dimmer rods and increase it if there are too many false detections. Formally it is threshold in SD of cross-correlation images between template and original image (see [[How does detection work?]] section).
-* _Show rejected detections in overlay?_ - will add to ImageJ [overlay](https://imagej.nih.gov/ij/docs/guide/146-11.html) detections that were rejected (they are still present in results table, but not in the [ROI Manager](https://imagej.nih.gov/ij/docs/guide/146-30.html#sub:ROI-Manager...), see below).
+* _Show rejected detections in overlay?_ - will add to ImageJ [overlay](https://imagej.nih.gov/ij/docs/guide/146-11.html) detections that were rejected (they are still present in results table, but not in the [ROI Manager](https://imagej.nih.gov/ij/docs/guide/146-30.html#sub:ROI-Manager...), see below). Rejection of detection happens when better fitted orientation of rod is detected in the same position. 
 
 Click 'OK' to start detection. The macro will report its progress in the _Log_ window (current slice and template rotation angle).
 
