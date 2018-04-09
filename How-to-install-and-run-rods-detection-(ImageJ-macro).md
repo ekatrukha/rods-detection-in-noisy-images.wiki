@@ -27,7 +27,7 @@ Detection results will be presented in [Results table](https://imagej.nih.gov/ij
 * _X\_,Y\_corr\_coord(px)_ - coordinates of detections in correlation map image. It is a technical information used by macro;
 * _**X\_,Y\_image\_coord(px)**_ - coordinates of detections in original image. Coordinates correspond to the middle of the rod (line segment);
 * _correl_ - cross-correlation value between template and image at the detected position. It characterizes the quality of template image of the rod fit.
-* _**angle(degrees)**_ - rotation angle of the detected rod. The angle is measured in degrees and calculated from 0 being vertical line and then rotating counterclockwise;
+* _**angle(degrees)**_ - rotation angle of the detected rod. The angle is measured in degrees and calculated from 0 being vertical line and then rotating counterclockwise (see [this gif](http://katpyxa.info/software/rods_detection/angles_template.gif));
 * _fit\_SD\_corr(px)_ - transverse width of line detection at the correlation image derived from Gaussian fit. It is a technical information used by macro;
 * _fit\_R2_ - quality of Gaussian fit to determine transverse width of line detection at the correlation image. It is a technical information used by macro;
 * _**status**_ - defines if it is "true" (value 0) or rejected detection (value 1 or 2). Rejected detection happens if there is better detection on top of it (with better _correl_ value). When importing results, rejected detections should be ignored or omitted.
