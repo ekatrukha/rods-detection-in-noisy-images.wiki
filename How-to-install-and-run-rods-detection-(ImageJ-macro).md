@@ -33,3 +33,6 @@ Detection results will be presented in [Results table](https://imagej.nih.gov/ij
 * _**status**_ - defines if it is "true" (value 0) or rejected detection (value 1 or 2). Rejected detection happens if there is better detection on top of it (with better _correl_ value). When importing results, rejected detections should be ignored or omitted.
 * _**Slice**_ - frame/slice number of the original movie for specific detection.
 * **_ROI\_Number_** - number of corresponding detection ROI in the ROI manager. It is equal to zero for rejected detections.
+
+In the end, provided example "_test_short.tif_" should look like this:   
+![test detections](http://katpyxa.info/software/rods_detection/test_short_detections.gif)
