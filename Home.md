@@ -8,5 +8,6 @@ Main topics:
 * **[[How to install and run rods detection (ImageJ macro)]]** 
 * **[[How to compose detection to tracks (Matlab)]]**
 * **[[How does detection work?]]**
+* **[[Rods enhancement filter (ImageJ macro)]]**
 
 Alternatively, to detect and track rods in movies with high signal-to-noise ratio, you can use [FIESTA](https://www.bcube-dresden.de/fiesta/wiki/Configuration) package from Stephan Diez lab, based on [this publication](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3117161/).
