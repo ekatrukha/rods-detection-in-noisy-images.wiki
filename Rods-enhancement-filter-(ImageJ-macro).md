@@ -9,4 +9,4 @@ Here is "_Maximum intensity projection_" filtering of example movie:
 
 ![filter MAX example](http://katpyxa.info/software/rods_detection/filter_MAX.gif)   
 
-One can try it with different projection options.
+Try it with different projection options.
