@@ -3,7 +3,7 @@
 Based on user provided parameters (rod length, thickness) macro generates a series of template images:   
 ![angles templates](http://katpyxa.info/software/rods_detection/angles_template.gif)  
 
-For each angle orientation, macro calculates normalized cross-correlation image between template and a frame of original movie. For example, here is an example movie frame:   
+For each angle orientation, macro calculates normalized cross-correlation image between template and a frame of original movie. Here is an example movie frame:   
 
 ![example frame](http://katpyxa.info/software/rods_detection/example_frame.png)
 
