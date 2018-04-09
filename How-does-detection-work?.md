@@ -19,8 +19,9 @@ In the next step macro looks for the pixel with maximum cross-correlation value.
 
 ![example CC](http://katpyxa.info/software/rods_detection/CC_match_result2.png)
 
-In addition, to prevent multiple detections, macro adds line image with unique ID to the "detection map" image: 
+In addition, to prevent multiple detections, macro adds line image with unique ID to the "detection map" image:   
 ![detection map image](http://katpyxa.info/software/rods_detection/lines_mask1.png)  
+
 This image is checked on every new detection. If current pixel is occupied by previous detection, based on the maximum correlation value one of the detection is rejected and the other one is kept.  
   
 Choosing "Show rejected detections in overlay?" option shows these rejected detections in red and blue (while "true" detections are in green).   
