@@ -24,3 +24,7 @@ Main parameters are:
 * _nSeqTreshold_ - minimum duration of a processive run in frames.
 
 Final output consists of new _tracks_ cell array with tracks and _runTracksindex_ array containing indexes of tracks with directional runs segments. In addition, tracks are exported to the same folder with the name + _"\_tracks2color.mdf"_ suffix in [MTrackJ](https://imagescience.org/meijering/software/mtrackj/) format and split to two clusters. Cluster 1 tracks contain directional runs, while Cluster 2 do not. To see them in MTrackJ, click _Displaying->Coloring: Per cluster_.
+
+In the end, provided example "_test_short.tif_" should look like this:   
+
+![tracks_and_detections](http://katpyxa.info/software/rods_detection/test_short_detections_n_tracks.gif)
