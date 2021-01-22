@@ -2,7 +2,7 @@ To use this plugin you will need to have an [ImageJ](http://rsbweb.nih.gov/ij/do
 
 (**NB!**) In addition, you will need to install [Template matching](https://sites.google.com/site/qingzongtseng/template-matching-ij-plugin#install) plugin.
 
-After downloading repository on your hard drive, open image or movie that you'd like to analyze in ImageJ and in menu navigate to _Plugins->Macros->Run..._ and choose '_rods_detection_in_noisy_images_v_0.1.ijm_' file.
+After downloading repository on your hard drive, open image or movie that you'd like to analyze in ImageJ and in menu navigate to _Plugins->Macros->Run..._ and choose '_rods_detection_in_noisy_images_v_0.2.ijm_' file.
 The following dialog should appear:   
 
 ![detection parameters dialog](http://katpyxa.info/software/rods_detection/detection_parameters.png)   
